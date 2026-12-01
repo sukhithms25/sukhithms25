@@ -97,7 +97,7 @@ TypeScript
 DARKSPOT-AI
 
 **Updated**
-30 Nov 2026
+01 Dec 2026
 
 <br />
 
